@@ -61,3 +61,6 @@ Operaciones: Las operaciones disponibles son más limitadas que en las listas, p
 
 Ejemplo: Una tupla colores = ("rojo", "verde", "azul") almacena tres colores y no permite modificar su contenido.
 
+Bibliografía: 
+
+Real Python. (n.d.). Python Lists. Real Python. Recuperado el 29 de mayo de 2024, de https://realpython.com/python-lists-tuples/
